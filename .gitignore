@@ -1,3 +1,6 @@
-node_modules/
 _site/
+.quarto/
 .DS_Store
+
+/.quarto/
+**/*.quarto_ipynb

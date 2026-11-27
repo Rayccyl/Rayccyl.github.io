@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: _site
+website:
+  title: "EAI 研究手记"
+  site-url: https://rayccyl.github.io
+  navbar:
+    right:
+      - text: 首页
+        href: index.qmd
+      - text: 最新周报
+        href: weekly/111/index.qmd
+      - text: GitHub
+        href: https://github.com/Rayccyl
+  page-footer:
+    left: EAI 研究手记
+    right: 记录问题，连接想法。
+format:
+  html:
+    lang: zh-CN
+    theme: cosmo
+    css: assets/style.css
+    toc: true
+    link-citations: true
+bibliography: references.bib
